@@ -1,0 +1,23 @@
+# só o site e os testes do Qiskit vão para o repositório
+deck/
+video/
+
+# dependências e builds
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+
+# fotos antigas que o site não usa mais
+identidade-visual/public/equipe/ryan.jpg
+identidade-visual/public/equipe/isabelly.jpg
+
+# sistema e editor
+.DS_Store
+.claude/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.log
+*.local
