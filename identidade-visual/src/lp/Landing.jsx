@@ -192,7 +192,7 @@ const roadmap = [
 const equipe = [
   {
     nome: 'Ryan Jeimysson',
-    foto: '/equipe/ryan-gh.jpg',
+    foto: `${import.meta.env.BASE_URL}equipe/ryan-gh.jpg`,
     sobre: 'Desenvolvedor full stack',
     curso: 'ADS na FIAP',
     url: 'https://www.linkedin.com/in/ryanjeimysson/',
@@ -201,7 +201,7 @@ const equipe = [
   {
     nome: 'Isabelly Viana Chavier Bustamante Sa',
     curto: 'Isabelly Bustamante',
-    foto: '/equipe/isabelly-gh.jpg',
+    foto: `${import.meta.env.BASE_URL}equipe/isabelly-gh.jpg`,
     // na foto do GitHub ela está à direita do centro: aproxima no rosto
     foco: { transform: 'scale(1.9)', transformOrigin: '58% 36%' },
     sobre: 'Dados & analytics, Python e Java',
@@ -211,7 +211,7 @@ const equipe = [
   },
   {
     nome: 'Lucas Scomparin',
-    foto: '/equipe/lucas-gh.jpg',
+    foto: `${import.meta.env.BASE_URL}equipe/lucas-gh.jpg`,
     foco: { transform: 'scale(1.45)', transformOrigin: '50% 34%' },
     sobre: 'Desenvolvedor full stack',
     curso: 'ADS na FIAP',

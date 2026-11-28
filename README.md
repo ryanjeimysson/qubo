@@ -2,6 +2,8 @@
 
 Projeto do **Desafio IBM Quantum** (FIAP). A Qubo é uma startup deep tech de cibersegurança que protege os dados de hoje contra as ameaças quânticas de amanhã, unindo inteligência artificial, defesa ativa e criptografia pós-quântica.
 
+**🌐 Site no ar: [ryanjeimysson.github.io/qubo](https://ryanjeimysson.github.io/qubo/)**
+
 ## O que tem aqui
 
 | Caminho | Conteúdo |

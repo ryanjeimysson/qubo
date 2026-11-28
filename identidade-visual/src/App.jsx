@@ -22,7 +22,7 @@ function Identidade() {
         <p className="eyebrow">Qubo · Desafio IBM Quantum</p>
         <h1>Identidade visual</h1>
         <nav className="page-nav" aria-label="Pranchas">
-          <a href="/">← Landing page</a>
+          <a href={import.meta.env.BASE_URL}>← Landing page</a>
           {pranchas.map((p) => (
             <a key={p.id} href={`#${p.id}`}>
               {p.titulo}
@@ -44,6 +44,8 @@ function Identidade() {
 }
 
 export default function App() {
-  const path = window.location.pathname.replace(/\/+$/, '')
+  // tira o prefixo do GitHub Pages (/qubo/) antes de decidir a página
+  const base = import.meta.env.BASE_URL.replace(/\/+$/, '')
+  const path = window.location.pathname.replace(base, '').replace(/\/+$/, '')
   return path === '/identidade' ? <Identidade /> : <Landing />
 }
