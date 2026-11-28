@@ -8,7 +8,7 @@ Projeto do **Desafio IBM Quantum** (FIAP). A Qubo é uma startup deep tech de ci
 
 | Caminho | Conteúdo |
 |---|---|
-| `identidade-visual/` | Site da Qubo (landing page) e pranchas da identidade visual, em React + Vite |
+| `identidade-visual/` | Site da Qubo (landing page), em React + Vite |
 | `teste_qiskit.py` | Primeiro teste com Qiskit |
 | `simulacao_ruido.py` | Simulação de circuito com ruído |
 
@@ -20,8 +20,7 @@ npm install
 npm run dev
 ```
 
-- Landing page: `http://localhost:5173/`
-- Identidade visual: `http://localhost:5173/identidade`
+O site abre em `http://localhost:5173/`.
 
 ## Rodar os testes do Qiskit
 

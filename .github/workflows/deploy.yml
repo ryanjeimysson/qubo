@@ -29,8 +29,6 @@ jobs:
           cache-dependency-path: identidade-visual/package-lock.json
       - run: npm ci
       - run: npm run build
-      # links diretos (ex.: /qubo/identidade) caem no 404 do Pages: ele serve o app
-      - run: cp dist/index.html dist/404.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: identidade-visual/dist
