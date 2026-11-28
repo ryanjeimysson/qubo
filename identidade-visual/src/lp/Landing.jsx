@@ -211,8 +211,8 @@ const equipe = [
   },
   {
     nome: 'Lucas Scomparin',
-    foto: '/equipe/lucas.jpg',
-    moldura: true,
+    foto: '/equipe/lucas-gh.jpg',
+    foco: { transform: 'scale(1.45)', transformOrigin: '50% 34%' },
     sobre: 'Desenvolvedor full stack',
     curso: 'ADS na FIAP',
     url: 'https://www.linkedin.com/in/lucas-scomparin/',
