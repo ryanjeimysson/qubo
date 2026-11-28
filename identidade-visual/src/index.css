@@ -1,0 +1,135 @@
+:root {
+  --vacuo: #050506;
+  --luz: #f2f0eb;
+  --azul: #3b8eea;
+  --laranja: #e8714a;
+  --texto-2: #cfcdc8;
+  --texto-3: #a3a3a3;
+  --linha: rgba(242, 240, 235, 0.14);
+  --serif: 'Newsreader', Georgia, serif;
+  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: #0d0d0f;
+  color: var(--luz);
+  font-family: var(--serif);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+/* ---------- página ---------- */
+.page {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 56px 32px 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+}
+
+.page-header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.page-header h1 {
+  font-weight: 300;
+  font-size: clamp(36px, 5vw, 64px);
+  letter-spacing: -0.02em;
+  line-height: 1.02;
+}
+
+.page-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.page-nav a {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--texto-2);
+  text-decoration: none;
+  padding: 10px 14px;
+  border: 1px solid var(--linha);
+  border-radius: 999px;
+}
+
+.page-nav a:hover {
+  color: var(--luz);
+  border-color: rgba(242, 240, 235, 0.4);
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  scroll-margin-top: 24px;
+}
+
+.section-label {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--texto-3);
+}
+
+/* ---------- prancha escalada ---------- */
+.board-frame {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid var(--linha);
+}
+
+.board {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0 0;
+  overflow: hidden;
+  background: var(--vacuo);
+}
+
+/* ---------- utilitários das pranchas ---------- */
+.eyebrow {
+  font-family: var(--mono);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--texto-3);
+}
+
+.mono {
+  font-family: var(--mono);
+}
+
+.fill {
+  position: absolute;
+  inset: 0;
+}
+
+.card {
+  padding: 32px;
+  border: 1px solid var(--linha);
+  border-radius: 16px;
+  background: #0b0c0f;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
